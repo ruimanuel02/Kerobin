@@ -1,0 +1,41 @@
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+*.out
+*.err
+
+# Cache
+cache/
+*.cache
+
+# Configurações locais
+.env
+.env.*
+.phpunit.result.cache
+
+# Composer
+/vendor/
+/composer.lock
+
+# IDEs e editores
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# PHPUnit
+coverage/
+.phpunit.cache/
+
+# Laravel (se estiver usando)
+/storage/*.key
+/storage/framework/cache/*
+/storage/framework/sessions/*
+/storage/framework/views/*
+/bootstrap/cache/*
+
+# Outros
+node_modules/

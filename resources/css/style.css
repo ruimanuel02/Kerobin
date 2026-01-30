@@ -1,0 +1,94 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background: #f9f9f9;
+}
+
+h1, h2 {
+    color: #333;
+}
+
+nav {
+    background: #333;
+    padding: 2px;
+    margin-bottom: 20px;
+}
+
+nav a {
+    color: #fff;
+    margin-right: 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    background: #fff;
+}
+
+table th, table td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: left;
+}
+
+table th {
+    background: #f0f0f0;
+}
+
+form {
+    margin-top: 15px;
+    background: #fff;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+label {
+    display: block;
+    margin-top: 2px;
+    font-weight: bold;
+}
+
+input,button {
+    margin-top: 5px;
+    padding: 8px;
+    width: 100%;
+    max-width: 300px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+button{
+    background: #28a745;
+    color: #fff;
+    cursor: pointer;
+    font-weight: bold;
+} 
+
+button:hover {
+    background: #54e576;
+}
+
+.actions {
+    display: flex;
+    gap: 10px;
+    
+}
+
+.actions a {
+    padding: 0px 30px 0px 30px;
+    align-content: center;
+    border: solid black 1px ;
+    border-radius: 10px;
+    margin-left: 10px;
+
+}
+
+    
